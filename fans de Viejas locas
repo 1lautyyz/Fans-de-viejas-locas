@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Viejas Locas - Página de Fans</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #111, #333);
+            margin: 0;
+            padding: 0;
+            color: white;
+        }
+
+        header {
+            background-color: #000;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            color: #ffcc00;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-style: italic;
+        }
+
+        .contenedor {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 10px;
+        }
+
+        .album, .cancion {
+            background-color: #1c1c1c;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.6);
+        }
+
+        .album h2, .cancion h2 {
+            margin-top: 0;
+            color: #ff4d6d;
+        }
+
+        .album p, .cancion p {
+            margin: 5px 0;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #000;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Viejas Locas</h1>
+        <p>Página de fans de la legendaria banda argentina</p>
+    </header>
+
+    <div class="contenedor">
+        <div class="album">
+            <h2>Álbum: Hermanos de Sangre</h2>
+            <p><strong>Año:</strong> 1997</p>
+            <p>Uno de los discos más representativos de Viejas Locas, con un sonido puro de rock barrial.</p>
+        </div>
+
+        <div class="cancion">
+            <h2>Todo sigue igual</h2>
+            <p>Un himno de la banda, con la esencia del rock argentino de los 90.</p>
+        </div>
+
+        <div class="cancion">
+            <h2>Homero</h2>
+            <p>Una canción que se convirtió en favorita de los fans, con letras que marcan una época.</p>
+        </div>
+
+        <div class="cancion">
+            <h2>Me gustas mucho</h2>
+            <p>Otro clásico que refleja el estilo único de Viejas Locas.</p>
+        </div>
+    </div>
+
+</body>
+</html>
+<div class="cancion">
+    <h2>Todo sigue igual</h2>
+    <p>Un himno de la banda, con la esencia del rock argentino de los 90.</p>
+    <p>
+        <a href="https://www.youtube.com/watch?v=S5NCI3msj1c" target="_blank">
+            ▶ Escuchar en YouTube
+        </a>
+    </p>
+</div>
+<footer>
+        © 2025 - Página de fans de Viejas Locas
+    </footer>
